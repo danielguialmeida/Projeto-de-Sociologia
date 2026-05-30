@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color:rgb(225, 241, 255);
+    font-family: "Stack Sans Text", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    overflow-x: hidden;
+}
+
+span{
+    color: red;
+}
+
+.content{
+    padding: 50px;
+}
+
+.ap_Tema h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.info_geral{
+    margin: 150px 50px;
+    display: flex;
+    justify-content: space-around;
+    gap: 100px;
+}
+
+.info{
+    max-width: 600px;
+}
+
+.info h2, .dados_dem h2, .impacto h2{
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+.info p, .dados_dem p, .impacto p{
+    font-size: 24px;
+    padding: 20px;
+}
+
+#mapa_paracatu{
+    height: 400px;
+}
+
+.dados_dem{
+    max-width: 400px;
+}
+
+.grafico{
+    background-color: #333;
+    width: 500px;
+    height: 500px;
+    border-radius: 15px;
+    order: -1;
+}
+
+.grafico h3{
+    position: relative;
+    color: #fff;
+    top: 50%;
+    text-align: center;
+    transform: translateY(-50%);
+    font-size: 24px;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.hidden.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 20px;
+}
+
+.grid p, .impacto p {
+    background: rgba(128, 128, 128, 0.1);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.impacto h2{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.impacto p{
+    margin: 20px;
+}
+
