@@ -17,7 +17,7 @@ span{
 }
 
 .content{
-    padding: 50px;
+    padding: 25px 50px 0 50px;
 }
 
 .ap_Tema h1{
@@ -32,16 +32,16 @@ span{
     gap: 100px;
 }
 
-.info{
+.intro{
     max-width: 600px;
 }
 
-.info h2, .dados_dem h2, .impacto h2{
+.info h2{
     margin-bottom: 20px;
     font-size: 36px;
 }
 
-.info p, .dados_dem p, .impacto p{
+.info p{
     font-size: 24px;
     padding: 20px;
 }
@@ -103,3 +103,6 @@ span{
     margin: 20px;
 }
 
+.soluçao{
+    margin-bottom: 0;
+}

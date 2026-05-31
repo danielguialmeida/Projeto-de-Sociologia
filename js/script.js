@@ -1,5 +1,5 @@
 const elements = document.querySelectorAll(
-    "section, div, img, h1, h2, button"
+    "section, div, img, h1, h2, button, .impacto p"
 );
 
 const observer = new IntersectionObserver((entries) => {
